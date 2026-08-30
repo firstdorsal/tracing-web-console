@@ -1,3 +1,5 @@
+
+
 # tracing-web-console
 
 [![Crates.io](https://img.shields.io/crates/v/tracing-web-console.svg?style=flat)](https://crates.io/crates/tracing-web-console)
@@ -41,7 +43,7 @@ Add to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-tracing-web-console = "0.1"
+tracing-web-console = "0.2"
 ```
 
 ## Quick Start
